@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos68FactorialMinusOneGcd",
+  "module": "Submissions.Erdos68FactorialMinusOneGcd.Proof",
+  "decl": "Submissions.Erdos68FactorialMinusOneGcd.Proof.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 333905c3-5723-4d4b-813a-96f53b8bd58a."
+}
