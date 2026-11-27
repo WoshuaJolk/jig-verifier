@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos68BlockQuotientResidue",
+  "module": "Submissions.Erdos68BlockQuotientResidue.Proof",
+  "decl": "Submissions.Erdos68BlockQuotientResidue.Proof.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 73d84a06-5722-4b29-8cc1-f8ae8c495392."
+}
