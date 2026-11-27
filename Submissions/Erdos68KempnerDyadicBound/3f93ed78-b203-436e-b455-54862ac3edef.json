@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos68KempnerDyadicBound",
+  "module": "Submissions.Erdos68KempnerDyadicBound.Proof",
+  "decl": "Submissions.Erdos68KempnerDyadicBound.Proof.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 3f93ed78-b203-436e-b455-54862ac3edef."
+}
