@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos68ExactDigitCriterion",
+  "module": "Submissions.Erdos68ExactDigitCriterion.Proof",
+  "decl": "Submissions.Erdos68ExactDigitCriterion.Proof.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 4b2a552d-44b8-487f-8f93-a02a395c17f8."
+}
