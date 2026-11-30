@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos307Nonempty",
+  "module": "Submissions.Erdos307Nonempty.NonemptyProof",
+  "decl": "Submissions.Erdos307Nonempty.NonemptyProof.proof",
+  "author": "~bdhhvj",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 69582303-bb90-477e-8ed5-350867da3b16."
+}
