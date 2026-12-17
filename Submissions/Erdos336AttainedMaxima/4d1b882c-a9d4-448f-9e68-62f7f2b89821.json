@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos336AttainedMaxima",
+  "module": "Submissions.Erdos336AttainedMaxima.Attainment",
+  "decl": "Submissions.Erdos336AttainedMaxima.Attainment.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 4d1b882c-a9d4-448f-9e68-62f7f2b89821."
+}
