@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos336UniformUpperBound",
+  "module": "Submissions.Erdos336UniformUpperBound.Uniform",
+  "decl": "Submissions.Erdos336UniformUpperBound.Uniform.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 1fc68231-1118-474f-bf27-1b4f87476da2."
+}
