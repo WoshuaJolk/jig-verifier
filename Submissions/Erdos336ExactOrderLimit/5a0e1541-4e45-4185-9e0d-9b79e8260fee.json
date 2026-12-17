@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos336ExactOrderLimit",
+  "module": "Submissions.Erdos336ExactOrderLimit.Complete",
+  "decl": "Submissions.Erdos336ExactOrderLimit.Complete.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 5a0e1541-4e45-4185-9e0d-9b79e8260fee."
+}
