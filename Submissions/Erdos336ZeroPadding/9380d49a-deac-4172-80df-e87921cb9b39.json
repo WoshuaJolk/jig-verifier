@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos336ZeroPadding",
+  "module": "Submissions.Erdos336ZeroPadding.Padding",
+  "decl": "Submissions.Erdos336ZeroPadding.Padding.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 9380d49a-deac-4172-80df-e87921cb9b39."
+}
