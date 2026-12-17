@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos336LeastOrderLowerBound",
+  "module": "Submissions.Erdos336LeastOrderLowerBound.EveryOrder",
+  "decl": "Submissions.Erdos336LeastOrderLowerBound.EveryOrder.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 822d423c-0300-46f6-8e8e-ae24125277f0."
+}
