@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos11VerifiedBelow10001",
+  "module": "Submissions.Erdos11VerifiedBelow10001.Extend",
+  "decl": "Submissions.Erdos11VerifiedBelow10001.Extend.proof",
+  "author": "metasj",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 7ee03e87-1bb2-4b20-937f-4e6f739eaa6f."
+}
