@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos850SporadicPair75",
+  "module": "Submissions.Erdos850SporadicPair75.Main",
+  "decl": "Submissions.Erdos850SporadicPair75.Main.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 00b0df59-ff2e-438b-9119-5bcd7c5f84b4."
+}
