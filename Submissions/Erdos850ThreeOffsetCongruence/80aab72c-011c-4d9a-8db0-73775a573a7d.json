@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos850ThreeOffsetCongruence",
+  "module": "Submissions.Erdos850ThreeOffsetCongruence.Main",
+  "decl": "Submissions.Erdos850ThreeOffsetCongruence.Main.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 80aab72c-011c-4d9a-8db0-73775a573a7d."
+}
