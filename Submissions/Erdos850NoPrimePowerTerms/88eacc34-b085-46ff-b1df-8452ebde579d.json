@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos850NoPrimePowerTerms",
+  "module": "Submissions.Erdos850NoPrimePowerTerms.Main",
+  "decl": "Submissions.Erdos850NoPrimePowerTerms.Main.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 88eacc34-b085-46ff-b1df-8452ebde579d."
+}
