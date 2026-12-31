@@ -1,0 +1,10 @@
+{
+  "schema": "conject.submission.v1",
+  "kind": "lean",
+  "statement_id": "Erdos850BeneluxCommonBase",
+  "module": "Submissions.Erdos850BeneluxCommonBase.Main",
+  "decl": "Submissions.Erdos850BeneluxCommonBase.Main.proof",
+  "author": "mw2000",
+  "expect": "green",
+  "note": "Submitted through the Jig API as artifact 4d964556-5001-4b2a-9956-a6af608b436a."
+}
